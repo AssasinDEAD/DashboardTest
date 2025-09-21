@@ -1,12 +1,10 @@
-import Dashboard from './pages/Dashboard'
+import React from "react";
+import Dashboard from "./pages/Dashboard.jsx";
 
-function App() {
+export default function App() {
   return (
-    <div className="app">
-      <h1>🚗 Авто Лиды Dashboard</h1>
+    <div className="min-h-screen bg-gray-100">
       <Dashboard />
     </div>
-  )
+  );
 }
-
-export default App
